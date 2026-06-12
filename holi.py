@@ -1,4 +1,4 @@
-""""El complejo educacional “Chile 2030”, desea realizar una
+"""El complejo educacional “Chile 2030”, desea realizar una
 aplicación computacional que le permita registrar en sus
 establecimientos los alumnos a sus cursos.
 2
@@ -24,9 +24,9 @@ lialum=[]
 for i in range(calum):
     print("----Datos del alumno nro ",i+1,"----")
     alumno={}
-    alumno["Nombre"]=input("Ingrese el nombre del alumno")
-    alumno["Dirección"]=input("Ingrese la direccion del alumno")
-    alumno["Telefono"]=input("Ingrese el telefono del alumno")
+    alumno["Nombre"]=input("Ingrese el nombre del alumno: ")
+    alumno["Dirección"]=input("Ingrese la direccion del alumno: ")
+    alumno["Telefono"]=input("Ingrese el telefono del alumno: ")
     lialum.append(alumno)
 
 print(lialum)
